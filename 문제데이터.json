@@ -541,7 +541,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M01.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652.jpg",
+      "answerVideo": {
+        "id": "NPG4FUT71GQ",
+        "start": 0,
+        "seconds": 15,
+        "title": "박지훈 | 이홍위 네이놈! 네놈이 감히 왕족을 능멸하는가! | 1시간 반복듣기",
+        "channel": "휘슬",
+        "label": "대사 반복 편집본"
+      }
     },
     {
       "id": "M02",
@@ -560,7 +568,15 @@
       "media": "https://www.youtube.com/watch?v=jZqTz1G8G04",
       "timeLimit": 10,
       "image": "사진/M02.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_01.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_01.jpg",
+      "answerVideo": {
+        "id": "jZqTz1G8G04",
+        "start": 45,
+        "seconds": 25,
+        "title": "【MV】CUTIE STREET「かわいいだけじゃだめですか？」",
+        "channel": "KAWAII LAB.",
+        "label": "공식 뮤직비디오"
+      }
     },
     {
       "id": "M03",
@@ -579,7 +595,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M03.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_02.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_02.jpg",
+      "answerVideo": {
+        "id": "l41gLWpd7tU",
+        "start": 0,
+        "seconds": 15,
+        "title": "김성규의 윤정아 윤정아",
+        "channel": "성규시즌",
+        "label": "챌린지 재현"
+      }
     },
     {
       "id": "M04",
@@ -598,7 +622,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M04.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_03.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_03.jpg",
+      "answerVideo": {
+        "id": "a1DkfZegC_o",
+        "start": 0,
+        "seconds": 20,
+        "title": "'늑구' 아홉 남매 아니었다?..'반전' 출생의 비밀 나왔다 (자막뉴스) / SBS",
+        "channel": "SBS 뉴스",
+        "label": "SBS 뉴스"
+      }
     },
     {
       "id": "M05",
@@ -617,7 +649,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M05.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_05.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_05.jpg",
+      "answerVideo": {
+        "id": "HytMcqnZwXQ",
+        "start": 0,
+        "seconds": 10,
+        "title": "초딩미 남친을 두었을 때",
+        "channel": "민와와",
+        "label": "본인 채널 커플 영상"
+      }
     },
     {
       "id": "M06",
@@ -646,7 +686,15 @@
       "answerNote": "예시 6개 중 5개 등, 서로 다른 표현 5개 이상이면 정답입니다.",
       "minCount": 5,
       "image": "사진/M06.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_06.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_06.jpg",
+      "answerVideo": {
+        "id": "lWU4iI5Lehg",
+        "start": 0,
+        "seconds": 20,
+        "title": "미나미 일본 갸루 말투 듣고 싶어",
+        "channel": "르센느 아니고 리센느",
+        "label": "갸루 말투 예시"
+      }
     },
     {
       "id": "M07",
@@ -665,7 +713,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M07.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_07.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_07.jpg",
+      "answerVideo": {
+        "id": "1CtABgdAifU",
+        "start": 0,
+        "seconds": 20,
+        "title": "Spice Up Your Life with some Peppiness (Official Music Video by PEPPO)",
+        "channel": "peppo",
+        "label": "페포 공식 영상"
+      }
     },
     {
       "id": "M08",
@@ -684,7 +740,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M08.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_08.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_08.jpg",
+      "answerVideo": {
+        "id": "6iXaTDpj7G4",
+        "start": 0,
+        "seconds": 20,
+        "title": "교권보호국 임한림 #참교육 #교권국",
+        "channel": "57초 빌런 - 탐구생활 Villain EP.1",
+        "label": "드라마 장면 편집"
+      }
     },
     {
       "id": "M09",
@@ -710,7 +774,15 @@
       "answerNote": "진행용 연기 예시 · 서로 다른 3종이면 인정합니다.",
       "minCount": 3,
       "image": "사진/M09.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_09.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_09.jpg",
+      "answerVideo": {
+        "id": "-rIjHa6I6N8",
+        "start": 0,
+        "seconds": 60,
+        "title": "남지현, 훅 들어온 선배 공민정의 한마디에 상처 #작은아씨들 EP.1 | tvN 220903 방송",
+        "channel": "tvN DRAMA",
+        "label": "tvN 드라마 원본"
+      }
     },
     {
       "id": "M10",
@@ -729,7 +801,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M10.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_10.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_10.jpg",
+      "answerVideo": {
+        "id": "k6CSt-ZKwT4",
+        "start": 0,
+        "seconds": 20,
+        "title": "모나리자에 숨어봤습니다. 이걸 못 찾아? '멧챠 카멜레온'",
+        "channel": "솜솜키친 SomSomKitchen",
+        "label": "게임 플레이 예시"
+      }
     },
     {
       "id": "M11",
@@ -748,7 +828,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M11.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_11.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_11.jpg",
+      "answerVideo": {
+        "id": "BcQytyROF10",
+        "start": 0,
+        "seconds": 25,
+        "title": "\"재용, 의선, 짠!\" 세상 화려한 치맥 나들이…\"갑자기 어디가?\" 젠슨 황 손에는 (현장영상) / SBS",
+        "channel": "SBS 뉴스",
+        "label": "SBS 현장 영상"
+      }
     },
     {
       "id": "M12",
@@ -767,7 +855,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M12.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_12.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_12.jpg",
+      "answerVideo": {
+        "id": "usDNtljdgMI",
+        "start": 0,
+        "seconds": 20,
+        "title": "이삭토스트 1인칭 알바생 시점",
+        "channel": "이순채",
+        "label": "원채널 작업 영상"
+      }
     },
     {
       "id": "M13",
@@ -786,7 +882,15 @@
       "media": "",
       "timeLimit": 10,
       "image": "사진/M13.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_13.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_13.jpg",
+      "answerVideo": {
+        "id": "YyUHfxuEu18",
+        "start": 0,
+        "seconds": 20,
+        "title": "VESPER를 만나보고 싶으신가요?",
+        "channel": "롯데월드 LOTTE WORLD",
+        "label": "롯데월드 공식 영상"
+      }
     },
     {
       "id": "M14",
@@ -806,7 +910,15 @@
       "timeLimit": 10,
       "image": "사진/M14.jpg",
       "imageOriginal": "KakaoTalk_20261222_092228652_14.jpg",
-      "hideSub": true
+      "hideSub": true,
+      "answerVideo": {
+        "id": "CEeI4XUeUFo",
+        "start": 25,
+        "seconds": 20,
+        "title": "ADDICTED - 지수 (JISOO) | SBS 261108 방송",
+        "channel": "SBSKPOP X INKIGAYO",
+        "label": "SBS 방송 무대"
+      }
     },
     {
       "id": "M15",
@@ -836,7 +948,15 @@
       "answerNote": "서로 다른 5개면 정답. 같은 표현의 변형은 1개로 셉니다.",
       "minCount": 5,
       "image": "사진/M15.jpg",
-      "imageOriginal": "KakaoTalk_20261222_092228652_15.jpg"
+      "imageOriginal": "KakaoTalk_20261222_092228652_15.jpg",
+      "answerVideo": {
+        "id": "OMolBs3puPY",
+        "start": 1693,
+        "seconds": 25,
+        "title": "유행어 자판기 허경환 역대 히트 유행어 복습 ㅋㅋㅋ | KBS 방송 111208",
+        "channel": "KBS Entertain: 깔깔티비",
+        "label": "KBS 유행어 모음"
+      }
     }
   ],
   "meme_selection": "사용자가 제공한 사진 15장과 지정 목록으로 전면 교체. 베스퍼·곽민경·페포·허경환 유행어는 보도·공식 자료로 보조 확인. 공연·연기 미션은 현장 인정 기준을 명시."
