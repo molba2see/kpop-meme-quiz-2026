@@ -275,7 +275,14 @@
       "level": "중",
       "hint": "3단 고음으로 유명한 솔로곡.",
       "accept": "제목 '좋은 날'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/2150694"
+      "url": "https://music.bugs.co.kr/track/2150694",
+      "answerVideo": {
+        "id": "jeqdYqsrsA0",
+        "start": 65,
+        "seconds": 15,
+        "title": "IU (아이유) _ Good Day (좋은 날) _ MV",
+        "channel": "1theK (원더케이)"
+      }
     },
     {
       "id": "L02",
@@ -285,7 +292,14 @@
       "level": "중",
       "hint": "빅뱅 멤버의 솔로곡. 몸이나 태도가 기운 모습을 뜻하는 제목.",
       "accept": "제목 '삐딱하게 (Crooked)'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/3191346"
+      "url": "https://music.bugs.co.kr/track/3191346",
+      "answerVideo": {
+        "id": "RKhsHGfrFmY",
+        "start": 50,
+        "seconds": 15,
+        "title": "G-DRAGON - 삐딱하게(CROOKED) M/V",
+        "channel": "BIGBANG"
+      }
     },
     {
       "id": "L03",
@@ -295,7 +309,14 @@
       "level": "중",
       "hint": "제목에 따뜻한 계절이 들어갑니다.",
       "accept": "제목 '봄날'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/30547148"
+      "url": "https://music.bugs.co.kr/track/30547148",
+      "answerVideo": {
+        "id": "xEeFrLSkMm8",
+        "start": 100,
+        "seconds": 15,
+        "title": "BTS (방탄소년단) '봄날 (Spring Day)' Official MV",
+        "channel": "HYBE LABELS"
+      }
     },
     {
       "id": "L04",
@@ -305,7 +326,14 @@
       "level": "중",
       "hint": "제목은 초신성을 뜻합니다.",
       "accept": "제목 'Supernova'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/6245033"
+      "url": "https://music.bugs.co.kr/track/6245033",
+      "answerVideo": {
+        "id": "phuiiNCxRMg",
+        "start": 45,
+        "seconds": 15,
+        "title": "aespa 에스파 'Supernova' MV",
+        "channel": "SMTOWN"
+      }
     },
     {
       "id": "L05",
@@ -315,7 +343,14 @@
       "level": "중",
       "hint": "자석처럼 끌리는 마음을 노래한 데뷔곡.",
       "accept": "제목 'Magnetic'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://www.genie.co.kr/detail/songInfo?xgnm=105872512"
+      "url": "https://www.genie.co.kr/detail/songInfo?xgnm=105872512",
+      "answerVideo": {
+        "id": "Vk5-c_v4gMU",
+        "start": 43,
+        "seconds": 15,
+        "title": "ILLIT (아일릿) ‘Magnetic’ Official MV",
+        "channel": "HYBE LABELS"
+      }
     },
     {
       "id": "L06",
@@ -325,7 +360,14 @@
       "level": "중",
       "hint": "키보드의 나란한 네 글자를 팀 이름으로 쓰는 밴드.",
       "accept": "제목 '고민중독'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/6239511"
+      "url": "https://music.bugs.co.kr/track/6239511",
+      "answerVideo": {
+        "id": "ImuWa3SJulY",
+        "start": 50,
+        "seconds": 15,
+        "title": "QWER '고민중독' Official MV",
+        "channel": "QWER"
+      }
     },
     {
       "id": "L07",
@@ -335,7 +377,14 @@
       "level": "중",
       "hint": "제목은 스스로를 북돋는 응원 구호.",
       "accept": "제목 '파이팅 해야지 (Feat. 이영지)'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/6189316"
+      "url": "https://music.bugs.co.kr/track/6189316",
+      "answerVideo": {
+        "id": "mBXBOLG06Wc",
+        "start": 50,
+        "seconds": 15,
+        "title": "부석순 (SEVENTEEN) '파이팅 해야지 (Feat. 이영지)' Official MV",
+        "channel": "HYBE LABELS"
+      }
     },
     {
       "id": "L08",
@@ -345,7 +394,14 @@
       "level": "중",
       "hint": "제목이 긴 곡. 영어 제목은 Fate.",
       "accept": "제목 '나는 아픈 건 딱 질색이니까'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/6230392"
+      "url": "https://music.bugs.co.kr/track/6230392",
+      "answerVideo": {
+        "id": "ATK7gAaZTOM",
+        "start": 45,
+        "seconds": 15,
+        "title": "(여자)아이들((G)I-DLE) - '나는 아픈 건 딱 질색이니까(Fate)' LIVE CLIP",
+        "channel": "i-dle (아이들)"
+      }
     },
     {
       "id": "L09",
@@ -355,7 +411,14 @@
       "level": "중",
       "hint": "책의 한 장을 떠올려 보세요.",
       "accept": "제목 '한 페이지가 될 수 있게'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/31650949"
+      "url": "https://music.bugs.co.kr/track/31650949",
+      "answerVideo": {
+        "id": "vnS_jn2uibs",
+        "start": 47,
+        "seconds": 15,
+        "title": "DAY6 \"Time of Our Life(한 페이지가 될 수 있게)\" M/V",
+        "channel": "JYP Entertainment"
+      }
     },
     {
       "id": "L10",
@@ -365,7 +428,14 @@
       "level": "중",
       "hint": "군 복무 시기 라이브로도 화제가 된 곡. 가수는 조승연.",
       "accept": "제목 'Drowning'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/6197438"
+      "url": "https://music.bugs.co.kr/track/6197438",
+      "answerVideo": {
+        "id": "tiKFuzpX-NA",
+        "start": 60,
+        "seconds": 15,
+        "title": "WOODZ 'Drowning' Live Clip",
+        "channel": "WOODZ"
+      }
     },
     {
       "id": "L11",
@@ -375,7 +445,14 @@
       "level": "중",
       "hint": "정규 1집 타이틀곡. 제목은 영어 두 단어.",
       "accept": "제목 'I AM'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://www.genie.co.kr/detail/songInfo?xgnm=101268096"
+      "url": "https://www.genie.co.kr/detail/songInfo?xgnm=101268096",
+      "answerVideo": {
+        "id": "6ZUIwj3FgUY",
+        "start": 55,
+        "seconds": 15,
+        "title": "IVE 아이브 'I AM' MV",
+        "channel": "STARSHIP"
+      }
     },
     {
       "id": "L12",
@@ -385,7 +462,14 @@
       "level": "중",
       "hint": "색깔과 미각을 조합한 제목의 여름 노래.",
       "accept": "제목 '빨간 맛 (Red Flavor)'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/30712317"
+      "url": "https://music.bugs.co.kr/track/30712317",
+      "answerVideo": {
+        "id": "WyiIGEHQP8o",
+        "start": 0,
+        "seconds": 15,
+        "title": "Red Velvet 레드벨벳 '빨간 맛 (Red Flavor)' MV",
+        "channel": "SMTOWN"
+      }
     },
     {
       "id": "L13",
@@ -395,7 +479,14 @@
       "level": "중",
       "hint": "제목은 '나도 같은 생각이야'라는 뜻의 영어 단어.",
       "accept": "제목 'Ditto'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://www.newjeans.jp/fanchant/eab4992487b3"
+      "url": "https://www.newjeans.jp/fanchant/eab4992487b3",
+      "answerVideo": {
+        "id": "Km71Rr9K-Bw",
+        "start": 10,
+        "seconds": 15,
+        "title": "NewJeans (뉴진스) 'Ditto' Performance Video",
+        "channel": "NewJeans"
+      }
     },
     {
       "id": "L14",
@@ -405,7 +496,14 @@
       "level": "중",
       "hint": "이 그룹의 데뷔곡. 줄여서 다만세.",
       "accept": "제목 '다시 만난 세계 (Into The New World)'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/2204328"
+      "url": "https://music.bugs.co.kr/track/2204328",
+      "answerVideo": {
+        "id": "0k2Zzkw_-0I",
+        "start": 70,
+        "seconds": 15,
+        "title": "Girls' Generation 소녀시대 '다시 만난 세계 (Into The New World)' MV",
+        "channel": "SMTOWN"
+      }
     },
     {
       "id": "L15",
@@ -415,7 +513,14 @@
       "level": "중",
       "hint": "도로 위에서 세 가지 색으로 안내하는 것.",
       "accept": "제목 '신호등'. 띄어쓰기·괄호·영문 표기 차이 허용. 동일 구절이 있는 다른 곡을 답하면 출처 확인 후 인정 가능.",
-      "url": "https://music.bugs.co.kr/track/6109832"
+      "url": "https://music.bugs.co.kr/track/6109832",
+      "answerVideo": {
+        "id": "SK6Sm2Ki9tI",
+        "start": 50,
+        "seconds": 15,
+        "title": "[MV] Lee Mujin(이무진) _ Traffic light(신호등)",
+        "channel": "1theK (원더케이)"
+      }
     }
   ],
   "memes": [
