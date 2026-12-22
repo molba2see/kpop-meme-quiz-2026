@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/작업원본/
+/진행화면.html
+/먼저읽기.txt
+/검증결과.json

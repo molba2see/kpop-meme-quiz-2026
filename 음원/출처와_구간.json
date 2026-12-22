@@ -1,0 +1,152 @@
+[
+  {
+    "id": "A01",
+    "title": "강남스타일",
+    "artist": "싸이 (PSY)",
+    "url": "https://www.youtube.com/watch?v=4AgDYTuZWOw",
+    "hardStart": 50.9,
+    "hardSeconds": 1,
+    "hookStart": 6.1,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A02",
+    "title": "Gee",
+    "artist": "소녀시대",
+    "url": "https://www.youtube.com/watch?v=qizghQs4K6E",
+    "hardStart": 47.5,
+    "hardSeconds": 1,
+    "hookStart": 58.5,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A03",
+    "title": "쏘리 쏘리 (SORRY, SORRY)",
+    "artist": "SUPER JUNIOR (슈퍼주니어)",
+    "url": "https://www.youtube.com/watch?v=_rX0IoeMSoc",
+    "hardStart": 45.13,
+    "hardSeconds": 1,
+    "hookStart": 59.85,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A04",
+    "title": "내가 제일 잘 나가",
+    "artist": "2NE1 (투애니원)",
+    "url": "https://www.youtube.com/watch?v=rnxZyt3f708",
+    "hardStart": 22.5,
+    "hardSeconds": 1,
+    "hookStart": 7.4,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A05",
+    "title": "으르렁 (Growl)",
+    "artist": "EXO (엑소)",
+    "url": "https://www.youtube.com/watch?v=qWvVSBUfLfE",
+    "hardStart": 48.77,
+    "hardSeconds": 1,
+    "hookStart": 59.35,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A06",
+    "title": "TT",
+    "artist": "TWICE (트와이스)",
+    "url": "https://www.youtube.com/watch?v=___h2czNhe0",
+    "hardStart": 66.29,
+    "hardSeconds": 1,
+    "hookStart": 75.6,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A07",
+    "title": "뚜두뚜두 (DDU-DU DDU-DU)",
+    "artist": "BLACKPINK (블랙핑크)",
+    "url": "https://www.youtube.com/watch?v=IPzouyj7FLA",
+    "hardStart": 0.5,
+    "hardSeconds": 1,
+    "hookStart": 75.5,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A08",
+    "title": "Dynamite",
+    "artist": "BTS (방탄소년단)",
+    "url": "https://www.youtube.com/watch?v=NvK9APEhcdk",
+    "hardStart": 43.2,
+    "hardSeconds": 1,
+    "hookStart": 41.85,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A09",
+    "title": "Next Level",
+    "artist": "aespa (에스파)",
+    "url": "https://www.youtube.com/watch?v=tkzYyEp4zB4",
+    "hardStart": 29.88,
+    "hardSeconds": 1,
+    "hookStart": 43.8,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A10",
+    "title": "LOVE DIVE",
+    "artist": "IVE (아이브)",
+    "url": "https://www.youtube.com/watch?v=hh5GKVa8VtM",
+    "hardStart": 36.22,
+    "hardSeconds": 1,
+    "hookStart": 40.85,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A11",
+    "title": "Hype Boy",
+    "artist": "NewJeans (뉴진스)",
+    "url": "https://www.youtube.com/watch?v=ghrlZIMDzbM",
+    "hardStart": 44,
+    "hardSeconds": 1,
+    "hookStart": 52.8,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A12",
+    "title": "손오공 (Super)",
+    "artist": "SEVENTEEN (세븐틴)",
+    "url": "https://www.youtube.com/watch?v=Ex2BKaNX8xA",
+    "hardStart": 41,
+    "hardSeconds": 1,
+    "hookStart": 55.09,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A13",
+    "title": "APT.",
+    "artist": "ROSÉ & Bruno Mars (로제·브루노 마스)",
+    "url": "https://www.youtube.com/watch?v=ekr2nIex040",
+    "hardStart": 36.34,
+    "hardSeconds": 1,
+    "hookStart": 10.6,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A14",
+    "title": "FAMOUS",
+    "artist": "ALLDAY PROJECT (올데이 프로젝트)",
+    "url": "https://www.youtube.com/watch?v=Yrz9I0B1GFM",
+    "hardStart": 20.42,
+    "hardSeconds": 1,
+    "hookStart": 30.2,
+    "hookSeconds": 3
+  },
+  {
+    "id": "A15",
+    "title": "REDRED",
+    "artist": "CORTIS (코르티스)",
+    "url": "https://www.youtube.com/watch?v=5sOgJQ3N03Q",
+    "hardStart": 28.3,
+    "hardSeconds": 1,
+    "hookStart": 39.65,
+    "hookSeconds": 3
+  }
+]
