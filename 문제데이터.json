@@ -278,10 +278,13 @@
       "url": "https://music.bugs.co.kr/track/2150694",
       "answerVideo": {
         "id": "jeqdYqsrsA0",
-        "start": 65,
+        "start": 171,
         "seconds": 15,
         "title": "IU (아이유) _ Good Day (좋은 날) _ MV",
-        "channel": "1theK (원더케이)"
+        "channel": "1theK (원더케이)",
+        "quoteAt": 172.3,
+        "cueQuote": "새로 바뀐 내 머리가",
+        "lrcId": 4970331
       }
     },
     {
@@ -295,10 +298,13 @@
       "url": "https://music.bugs.co.kr/track/3191346",
       "answerVideo": {
         "id": "RKhsHGfrFmY",
-        "start": 50,
+        "start": 66,
         "seconds": 15,
         "title": "G-DRAGON - 삐딱하게(CROOKED) M/V",
-        "channel": "BIGBANG"
+        "channel": "BIGBANG",
+        "quoteAt": 66.39,
+        "cueQuote": "텅텅 빈 길거리를 가득 채운",
+        "lrcId": 3360819
       }
     },
     {
@@ -312,10 +318,13 @@
       "url": "https://music.bugs.co.kr/track/30547148",
       "answerVideo": {
         "id": "xEeFrLSkMm8",
-        "start": 100,
+        "start": 64,
         "seconds": 15,
         "title": "BTS (방탄소년단) '봄날 (Spring Day)' Official MV",
-        "channel": "HYBE LABELS"
+        "channel": "HYBE LABELS",
+        "quoteAt": 65.0,
+        "cueQuote": "여긴 온통 겨울 뿐이야",
+        "lrcId": 5414418
       }
     },
     {
@@ -329,10 +338,13 @@
       "url": "https://music.bugs.co.kr/track/6245033",
       "answerVideo": {
         "id": "phuiiNCxRMg",
-        "start": 45,
+        "start": 20,
         "seconds": 15,
         "title": "aespa 에스파 'Supernova' MV",
-        "channel": "SMTOWN"
+        "channel": "SMTOWN",
+        "quoteAt": 20.37,
+        "cueQuote": "서로의 존재를 느껴",
+        "lrcId": 9157016
       }
     },
     {
@@ -346,10 +358,13 @@
       "url": "https://www.genie.co.kr/detail/songInfo?xgnm=105872512",
       "answerVideo": {
         "id": "Vk5-c_v4gMU",
-        "start": 43,
+        "start": 83,
         "seconds": 15,
         "title": "ILLIT (아일릿) ‘Magnetic’ Official MV",
-        "channel": "HYBE LABELS"
+        "channel": "HYBE LABELS",
+        "quoteAt": 84.25,
+        "cueQuote": "숨기고 싶지 않아 자석 같은",
+        "lrcId": 7424652
       }
     },
     {
@@ -363,10 +378,13 @@
       "url": "https://music.bugs.co.kr/track/6239511",
       "answerVideo": {
         "id": "ImuWa3SJulY",
-        "start": 50,
+        "start": 77,
         "seconds": 15,
         "title": "QWER '고민중독' Official MV",
-        "channel": "QWER"
+        "channel": "QWER",
+        "quoteAt": 77.68,
+        "cueQuote": "네 맘의 비밀번호",
+        "lrcId": 31798763
       }
     },
     {
@@ -380,10 +398,13 @@
       "url": "https://music.bugs.co.kr/track/6189316",
       "answerVideo": {
         "id": "mBXBOLG06Wc",
-        "start": 50,
+        "start": 34,
         "seconds": 15,
         "title": "부석순 (SEVENTEEN) '파이팅 해야지 (Feat. 이영지)' Official MV",
-        "channel": "HYBE LABELS"
+        "channel": "HYBE LABELS",
+        "quoteAt": 34.69,
+        "cueQuote": "우린 다 이어폰 꽂은",
+        "lrcId": 2921430
       }
     },
     {
@@ -397,10 +418,13 @@
       "url": "https://music.bugs.co.kr/track/6230392",
       "answerVideo": {
         "id": "ATK7gAaZTOM",
-        "start": 45,
+        "start": 76,
         "seconds": 15,
         "title": "(여자)아이들((G)I-DLE) - '나는 아픈 건 딱 질색이니까(Fate)' LIVE CLIP",
-        "channel": "i-dle (아이들)"
+        "channel": "i-dle (아이들)",
+        "quoteAt": 76.49,
+        "cueQuote": "저녁이 돼도 배고픔까지 까먹고",
+        "lrcId": 5667592
       }
     },
     {
@@ -414,10 +438,13 @@
       "url": "https://music.bugs.co.kr/track/31650949",
       "answerVideo": {
         "id": "vnS_jn2uibs",
-        "start": 47,
+        "start": 44,
         "seconds": 15,
         "title": "DAY6 \"Time of Our Life(한 페이지가 될 수 있게)\" M/V",
-        "channel": "JYP Entertainment"
+        "channel": "JYP Entertainment",
+        "quoteAt": 46.0,
+        "cueQuote": "다른 건 다 제쳐 두고",
+        "lrcId": 7915817
       }
     },
     {
@@ -431,10 +458,13 @@
       "url": "https://music.bugs.co.kr/track/6197438",
       "answerVideo": {
         "id": "tiKFuzpX-NA",
-        "start": 60,
+        "start": 114,
         "seconds": 15,
         "title": "WOODZ 'Drowning' Live Clip",
-        "channel": "WOODZ"
+        "channel": "WOODZ",
+        "quoteAt": 114.66,
+        "cueQuote": "너 떠나고 이곳은 잠겨",
+        "lrcId": 7199204
       }
     },
     {
@@ -448,10 +478,13 @@
       "url": "https://www.genie.co.kr/detail/songInfo?xgnm=101268096",
       "answerVideo": {
         "id": "6ZUIwj3FgUY",
-        "start": 55,
+        "start": 75,
         "seconds": 15,
         "title": "IVE 아이브 'I AM' MV",
-        "channel": "STARSHIP"
+        "channel": "STARSHIP",
+        "quoteAt": 75.99,
+        "cueQuote": "사소한 건 다 아득해져 와",
+        "lrcId": 7640049
       }
     },
     {
@@ -465,10 +498,13 @@
       "url": "https://music.bugs.co.kr/track/30712317",
       "answerVideo": {
         "id": "WyiIGEHQP8o",
-        "start": 0,
+        "start": 31,
         "seconds": 15,
         "title": "Red Velvet 레드벨벳 '빨간 맛 (Red Flavor)' MV",
-        "channel": "SMTOWN"
+        "channel": "SMTOWN",
+        "quoteAt": 31.77,
+        "cueQuote": "야자나무 그늘 아래 졸고 싶고",
+        "lrcId": 8276535
       }
     },
     {
@@ -482,10 +518,13 @@
       "url": "https://www.newjeans.jp/fanchant/eab4992487b3",
       "answerVideo": {
         "id": "Km71Rr9K-Bw",
-        "start": 10,
+        "start": 30,
         "seconds": 15,
         "title": "NewJeans (뉴진스) 'Ditto' Performance Video",
-        "channel": "NewJeans"
+        "channel": "NewJeans",
+        "quoteAt": 30.78,
+        "cueQuote": "함께한 기억처럼 널 보는 내 마음은",
+        "lrcId": 1207513
       }
     },
     {
@@ -499,10 +538,13 @@
       "url": "https://music.bugs.co.kr/track/2204328",
       "answerVideo": {
         "id": "0k2Zzkw_-0I",
-        "start": 70,
+        "start": 65,
         "seconds": 15,
         "title": "Girls' Generation 소녀시대 '다시 만난 세계 (Into The New World)' MV",
-        "channel": "SMTOWN"
+        "channel": "SMTOWN",
+        "quoteAt": 66.0,
+        "cueQuote": "특별한 기적을 기다리지마",
+        "lrcId": 7078548
       }
     },
     {
@@ -516,10 +558,13 @@
       "url": "https://music.bugs.co.kr/track/6109832",
       "answerVideo": {
         "id": "SK6Sm2Ki9tI",
-        "start": 50,
+        "start": 21,
         "seconds": 15,
         "title": "[MV] Lee Mujin(이무진) _ Traffic light(신호등)",
-        "channel": "1theK (원더케이)"
+        "channel": "1theK (원더케이)",
+        "quoteAt": 21.46,
+        "cueQuote": "이제야 목적지를 정했지만",
+        "lrcId": 2121745
       }
     }
   ],
